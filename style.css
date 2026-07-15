@@ -1,0 +1,23 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #d7ee0c;
+  margin: 0;
+  padding: 20px;
+}
+
+h1 {
+  color: #d9480f;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  background: Red;
+  padding: 10px;
+  margin-bottom: 8px;
+  border-radius: 6px;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+}
